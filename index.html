@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juanky Robaina</title>
+<meta name="description" content="I build AI tools and teach people to build their own. Full site coming soon.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2B2B'/%3E%3Ctext x='32' y='42' font-family='Arial, sans-serif' font-size='28' font-weight='bold' fill='%235EEAD4' text-anchor='middle'%3EJR%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg:        #0B2B2B;  /* deep dark teal */
+    --text:      #E4F2EF;  /* near-white with a teal cast */
+    --muted:     #8FB8B2;  /* desaturated teal gray */
+    --accent:    #5EEAD4;  /* light teal */
+    --accent-2:  #2DD4BF;  /* mid teal */
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100%;
+    padding: 48px 24px;
+  }
+  main { max-width: 620px; width: 100%; }
+  .name {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: clamp(1.7rem, 4.5vw, 2.4rem);
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 22px;
+  }
+  p.lede {
+    font-size: clamp(1rem, 2.4vw, 1.1rem);
+    color: var(--text);
+    margin-bottom: 34px;
+    max-width: 34em;
+  }
+  /* ================================================================
+     EMAIL ADDRESS — appears twice: in the href below and in the
+     visible text. To change it, search this file for "juanky@"
+     and replace both spots.
+     ================================================================ */
+  a.email {
+    display: inline-block;
+    font-size: clamp(1rem, 2.6vw, 1.15rem);
+    font-weight: 700;
+    color: var(--accent-2);
+    text-decoration: none;
+    border: 2px solid var(--accent-2);
+    border-radius: 999px;
+    padding: 12px 26px;
+    margin-bottom: 44px;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  a.email:hover, a.email:focus {
+    background: var(--accent-2);
+    color: var(--bg);
+  }
+  footer {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  footer .sep { margin: 0 10px; }
+  /* ================================================================
+     LINKEDIN — the profile URL lives in the href below. Swap it
+     here if the profile address ever changes.
+     ================================================================ */
+  footer a {
+    color: var(--accent-2);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent-2);
+  }
+  footer a:hover, footer a:focus { color: var(--accent); border-bottom-color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <div class="name">JUANKY ROBAINA</div>
+  <h1>I build AI tools and teach people to build their own.</h1>
+  <p class="lede">The site will collect the builds: tools I&rsquo;ve made, how they work, and what I&rsquo;d change. If a build like that would help you or your team, the fastest way to reach me is email.</p>
+  <a class="email" href="mailto:juanky@juankyrobaina.com">juanky@juankyrobaina.com</a>
+  <footer>
+    Full site coming soon<span class="sep">|</span><a href="https://www.linkedin.com/in/juancarlosrobainamba" rel="me">LinkedIn</a>
+  </footer>
+</main>
+</body>
+</html>
